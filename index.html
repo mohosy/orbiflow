@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbiflow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Orbiflow</h1>
+      <p>N-body orbital mechanics sandbox with tunable gravity wells and velocity injection.</p>
+    </header>
+
+    <section class="controls">
+      <label>Bodies <input id="bodies" type="range" min="20" max="300" value="120" /></label>
+      <label>Gravity <input id="gravity" type="range" min="1" max="200" value="72" /></label>
+      <label>Damping <input id="damping" type="range" min="90" max="100" value="99" /></label>
+      <label>
+        Seed Pattern
+        <select id="pattern">
+          <option value="disk">Disk</option>
+          <option value="ring">Ring</option>
+          <option value="binary">Binary</option>
+          <option value="spray">Spray</option>
+        </select>
+      </label>
+      <button id="reset">Reset System</button>
+      <button id="pause">Pause</button>
+      <span id="status">Running</span>
+    </section>
+
+    <canvas id="space" width="1280" height="680"></canvas>
+    <section id="metrics" class="metrics"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
